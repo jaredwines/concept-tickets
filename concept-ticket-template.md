@@ -2,32 +2,28 @@
 
 ## Objective
 
-Describe what the user wants to accomplish and why.
+Describe what to accomplish and why.
 
 ## Requirements
 
-Capture applicable mandatory requirements, established decisions, preferences, constraints, exclusions, and safeguards. Clearly distinguish mandatory requirements from preferences.
+Capture applicable requirements, established decisions, preferences, constraints, exclusions, and safeguards. Distinguish requirements from preferences.
 
 ## Desired Outcomes
 
-Describe the expected results and observable conditions for success without unnecessarily prescribing implementation.
+Describe what success looks like, preferably in one concise paragraph without repeating requirements.
 
 ## Context
 
-Preserve relevant project information, documentation, references, prior decisions, dependencies, and unresolved questions. Distinguish verified information from assumptions.
+Include essential background, documentation, references, dependencies, related tickets, and unresolved questions. Distinguish verified facts from assumptions.
 
 ## Planning Handoff
 
-Retrieve and apply the authoritative Optimon Planning Methodology:
+Retrieve and apply the authoritative [Optimon Planning Methodology](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md). Identify its applicable revision and follow all ten stages, execution rules, and applicable adaptation rules.
 
-https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md
+Retrieve and follow relevant project documentation and governing instructions. Inspect the applicable project and environment using authorized access, respecting permissions and safeguards. Account for any project or environment that does not yet exist.
 
-Identify the applicable revision and follow all ten stages, execution rules, and applicable adaptation rules.
+Develop and validate the simplest sufficient implementation plan that preserves the established intent, requirements, preferences, constraints, and desired outcomes.
 
-Retrieve and follow relevant project-specific documentation and governing instructions, and inspect the applicable project and environment using authorized access. Respect applicable permissions and safeguards. If the project or environment does not yet exist, establish that fact and account for it in planning.
-
-Develop and validate a detailed implementation plan that preserves the established user intent, requirements, preferences, constraints, and desired outcomes.
-
-Disclose material assumptions, conflicts, risks, unanswered questions, and access limitations. If required sources or access are unavailable, disclose the limitation and do not claim verified compliance.
+Disclose material assumptions, conflicts, risks, unanswered questions, and access limitations. Do not claim verified compliance when required sources or access are unavailable.
 
 Obtain appropriate authorization before implementation. This ticket does not independently authorize execution.
