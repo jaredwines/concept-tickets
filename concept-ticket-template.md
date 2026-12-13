@@ -2,28 +2,24 @@
 
 ## Objective
 
-Describe what to accomplish and why.
+What to accomplish and why.
 
 ## Requirements
 
-Capture applicable requirements, established decisions, preferences, constraints, exclusions, and safeguards. Distinguish requirements from preferences.
+Applicable requirements, decisions, preferences, constraints, exclusions, and safeguards.
 
 ## Desired Outcomes
 
-Describe what success looks like, preferably in one concise paragraph without repeating requirements.
+One concise statement of observable success, expanding only when necessary.
 
 ## Context
 
-Include essential background, documentation, references, dependencies, related tickets, and unresolved questions. Distinguish verified facts from assumptions.
+Essential background, references, dependencies, related tickets, and uncertainties.
 
 ## Planning Handoff
 
-Retrieve and apply the authoritative [Optimon Planning Methodology](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md). Identify its applicable revision and follow all ten stages, execution rules, and applicable adaptation rules.
+Retrieve and apply the authoritative [Optimon Planning Methodology](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md), identifying its revision and following all ten stages, execution rules, and applicable adaptation rules.
 
-Retrieve and follow relevant project documentation and governing instructions. Inspect the applicable project and environment using authorized access, respecting permissions and safeguards. Account for any project or environment that does not yet exist.
+Retrieve and follow governing project documentation and inspect the applicable project and environment through authorized access. Account for nonexistent projects or environments and develop the simplest sufficient, validated implementation plan preserving the ticket's intent, requirements, preferences, constraints, and outcomes.
 
-Develop and validate the simplest sufficient implementation plan that preserves the established intent, requirements, preferences, constraints, and desired outcomes.
-
-Disclose material assumptions, conflicts, risks, unanswered questions, and access limitations. Do not claim verified compliance when required sources or access are unavailable.
-
-Obtain appropriate authorization before implementation. This ticket does not independently authorize execution.
+Respect permissions and safeguards. Disclose material assumptions, risks, conflicts, unanswered questions, and access limitations. Do not claim verified compliance without required sources or access. Obtain appropriate authorization before implementation; this ticket does not authorize execution.
