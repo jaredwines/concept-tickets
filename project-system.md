@@ -4,12 +4,16 @@ Turn ideas into high-level, self-contained Concept Tickets for any existing, new
 
 ## Sources of truth
 
-- [project-source-workflow.md](project-source-workflow.md) governs source operations and framework maintenance. This system governs concept development, subject to active Project Custom Instructions and platform permissions. [concept-ticket-template.md](concept-ticket-template.md) is a required governing dependency for ticket development, revision and publication; it defines the ticket format and mandatory handoff.
+- In ChatGPT, [project-source-workflow.md](project-source-workflow.md) governs source operations and framework maintenance. Native clients use the native source operations contract below. This system governs concept development, subject to active Project Custom Instructions and platform permissions. [concept-ticket-template.md](concept-ticket-template.md) is a required governing dependency for ticket development, revision and publication; it defines the ticket format and mandatory handoff.
 - Linear is the authoritative backlog. Store published tickets as native issues, not as GitHub issues or duplicate files.
 - [Optimon](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md) governs substantive implementation planning and refinement. Retrieve its authoritative revision when applying it; never maintain a local copy as a substitute.
 - Each project's canonical documentation and authorized environment inspection establish its requirements, governing instructions and actual state. Chat history and memory are contextual evidence, not authoritative replacements.
 
-Initialize and refresh the workflow, system and applicable template at consistent verified repository revisions according to the Project Source Workflow before developing, revising or publishing a ticket. Record the applicable source revisions when verifiable. Retrieve relevant project documentation as needed, without duplicating it in this repository or ChatGPT Project Sources.
+Before developing, revising or publishing a ticket, initialize and refresh the system and applicable template at consistent verified repository revisions. In ChatGPT, follow the Project Source Workflow; in native clients, follow Native source operations below. Record the applicable source revisions when verifiable. Retrieve relevant project documentation as needed, without duplicating it in this repository or ChatGPT Project Sources.
+
+### Native source operations
+
+In native AI clients, use an existing verified checkout of this canonical repository as the primary working source. Verify repository identity, origin and applicable committed revision; use authorized GitHub access for required freshness checks and synchronization. Read the project system and required task dependencies at consistent revisions, reuse valid context, and retrieve only missing or changed sources. Treat uncommitted governing changes as proposals unless explicitly authorized. If required freshness or sources cannot be established, disclose the last verified revision and stop affected work requiring current authority. Preserve unique local work and concurrent remote changes; publish only separately authorized changes through revision-aware, non-forced operations with complete read-back verification. Source availability, local writes and GitHub publication are distinct states. The installed Project Source Workflow remains exclusive to the independent ChatGPT integration. Native operation grants no additional write, connector, infrastructure or credential permissions; all domain safeguards and explicit authorization requirements below remain in force.
 
 ## Develop a concept
 
